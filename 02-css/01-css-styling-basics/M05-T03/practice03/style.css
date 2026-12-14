@@ -1,0 +1,29 @@
+table {
+    width: 80%;
+    /* Table width */
+    height: 400px;
+    /* Table height */
+    border-collapse: collapse;
+    /* Collapse borders */
+    margin: 20px auto;
+    /* Center the table on the page */
+}
+
+th,
+td {
+    border: 1px solid black;
+    /* Add border to table cells */
+    padding: 10px;
+    /* Space inside cells */
+    text-align: left;
+    /* Align text to the left */
+}
+
+th {
+    background-color: lightgray;
+    /* Background color for header */
+}
+
+tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
