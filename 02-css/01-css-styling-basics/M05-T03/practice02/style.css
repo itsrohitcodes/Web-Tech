@@ -1,0 +1,9 @@
+input {
+    padding: 10px;
+    /* Adds padding to the input field */
+    border: 2px solid gray;
+}
+
+input:focus {
+    background-color: lightgreen;
+}
