@@ -1,0 +1,9 @@
+.highlight {
+    background-color: yellow;
+    color: black;
+}
+
+p:not(.highlight) {
+    background-color: lightpink;
+    color: white;
+}
