@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ff0f0f;
+}
+
+.container {
+    display: flex;
+    width: 80%;
+    /* Fixed width to observe the effect */
+    gap: 10px;
+    /* Adds space between buttons */
+}
+
+/* Base styles for all buttons */
+.btn {
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    background-color: #4CAF50;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+/* Flex-grow and Flex-shrink behavior */
+.btn1 {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.btn2 {
+    flex-grow: 2;
+    flex-shrink: 1;
+}
+
+.btn3 {
+    flex-grow: 0;
+    flex-shrink: 0;
+}
