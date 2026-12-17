@@ -1,0 +1,10 @@
+.container {
+    display: flex;
+    height: 300px;
+    /* Adjust height to see vertical alignment */
+    align-content: center;
+    /* Final Value: space-between */
+    gap: 10px;
+    background-color: aqua;
+    flex-wrap: wrap;
+}
