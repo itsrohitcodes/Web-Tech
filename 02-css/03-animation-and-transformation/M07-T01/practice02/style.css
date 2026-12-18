@@ -1,0 +1,18 @@
+/* Base style for the element */
+.zoom-effect {
+    width: 200px;
+    height: 100px;
+    border: 2px solid black;
+    background-color: yellow;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin: 90px;
+}
+
+/* Task: Add the scale transformation on hover here */
+.zoom-effect:hover {
+    transform: scale(1.5);
+}
