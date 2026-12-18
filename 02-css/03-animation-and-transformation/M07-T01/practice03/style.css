@@ -1,0 +1,17 @@
+/* Base style for the element */
+.tilt-effect {
+    width: 200px;
+    height: 100px;
+    background-color: #FF6347;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin: 50px;
+}
+
+/* Task: Add the skew transformation on hover here */
+.tilt-effect:hover {
+    transform: skew(10deg, 15deg);
+}
