@@ -1,0 +1,14 @@
+.move-right {
+    width: 200px;
+    height: 100px;
+    background-color: black;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: green;
+}
+
+.move-right:hover {
+    transform: translate(500px, 0);
+}
