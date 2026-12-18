@@ -1,0 +1,18 @@
+/* Base style for the element */
+.rotate-effect {
+    width: 200px;
+    height: 100px;
+    background-color: #FF6347;
+    /* Tomato color */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin: 90px;
+}
+
+/* Task: Add the rotate transformation on hover here */
+.rotate-effect:hover {
+    transform: rotate(45deg);
+}
